@@ -41,7 +41,7 @@ Each vehicle type has different base fare and rate per kilometer.
 CityCab-Fare-Calculator
 │
 ├── main.py
-├── ride_history.json
+├── gitignore
 └── README.md
 ```
 
