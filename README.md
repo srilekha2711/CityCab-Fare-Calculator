@@ -62,6 +62,7 @@ python main.py
 * Add user login system
 * Add more vehicle types
 
+Note: ride_history.json and receipt files are generated automatically when running the program.
 ## Author
 
 Srilekha
