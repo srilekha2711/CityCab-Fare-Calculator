@@ -51,21 +51,21 @@ class VehicleConfig:
     """Vehicle configuration and rate management."""
 
     VEHICLES = {
-        'Economy': {
+        'economy': {
             'rate_per_km': 10,
             'base_fare': 20,
             'min_fare': 50,
             'capacity': '4 passengers',
             'description': 'Affordable rides for daily commute'
         },
-        'Premium': {
+        'premium': {
             'rate_per_km': 18,
             'base_fare': 40,
             'min_fare': 100,
             'capacity': '4 passengers',
             'description': 'Comfortable sedans with premium service'
         },
-        'SUV': {
+        'suv': {
             'rate_per_km': 25,
             'base_fare': 60,
             'min_fare': 150,
@@ -277,7 +277,7 @@ class ReceiptPrinter:
             filename = f"receipt_{ride.timestamp.strftime('%Y%m%d_%H%M%S')}.txt"
 
         try:
-            with open(filename, 'w') as f:
+            with open(filename, 'w', encoding='utf-8') as f:
                 f.write("=" * 60 + "\n")
                 f.write("CITYCAB RIDE RECEIPT\n".center(60))
                 f.write("=" * 60 + "\n\n")
@@ -379,7 +379,9 @@ class FareCalcApp:
 
             # Vehicle type input
             while True:
-                vehicle = input(f"  Vehicle Type: {Colors.GREEN}").strip().title()
+                vehicle = input(f"  Vehicle Type: {Colors.GREEN}").strip()
+                valid_vehicles = [v.lower() for v in VehicleConfig.list_vehicles()]
+                #vehicle = input(f"  Vehicle Type: {Colors.GREEN}").strip().title()
                 print(Colors.END, end='')
                 if vehicle in VehicleConfig.list_vehicles():
                     break

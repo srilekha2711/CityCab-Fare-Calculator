@@ -1,0 +1,27 @@
+============================================================
+                   CITYCAB RIDE RECEIPT
+                    ============================================================
+
+Booking Details:
+  Date & Time:      10 Apr 2026, 12:07 AM
+  Vehicle Type:     economy
+  Distance:         3.0 km
+  Trip Hour:        13:00 hrs
+
+Fare Breakdown:
+  Base Fare:                    ₹   20.00
+  Distance Charge:              ₹   30.00
+  ------------------------------------------------------------
+  Subtotal:                     ₹   50.00
+
+  Promo Code: VIP30
+  30% VIP discount
+  Discount:                    -₹   15.00
+
+  Minimum Fare Applied
+
+  TOTAL AMOUNT:                 ₹   50.00
+============================================================
+
+Thank you for choosing CityCab!
+Safe travels!

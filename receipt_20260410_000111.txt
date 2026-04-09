@@ -1,0 +1,25 @@
+============================================================
+                   CITYCAB RIDE RECEIPT
+                    ============================================================
+
+Booking Details:
+  Date & Time:      10 Apr 2026, 12:01 AM
+  Vehicle Type:     suv
+  Distance:         7.0 km
+  Trip Hour:        5:00 hrs
+
+Fare Breakdown:
+  Base Fare:                    ₹   60.00
+  Distance Charge:              ₹  175.00
+  ------------------------------------------------------------
+  Subtotal:                     ₹  235.00
+
+  Surge Pricing (Late Night)
+  Multiplier: 1.2x         ₹   47.00
+  Total After Surge:            ₹  282.00
+
+  TOTAL AMOUNT:                 ₹  282.00
+============================================================
+
+Thank you for choosing CityCab!
+Safe travels!

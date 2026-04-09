@@ -1,0 +1,11 @@
+============================================================
+                   CITYCAB RIDE RECEIPT
+                    ============================================================
+
+Booking Details:
+  Date & Time:      09 Apr 2026, 11:59 PM
+  Vehicle Type:     suv
+  Distance:         7.0 km
+  Trip Hour:        8:00 hrs
+
+Fare Breakdown:

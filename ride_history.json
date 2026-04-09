@@ -1,0 +1,36 @@
+[
+  {
+    "timestamp": "2026-04-10 00:01:11",
+    "vehicle_type": "suv",
+    "distance": 7.0,
+    "hour": 5,
+    "base_fare": 60,
+    "distance_fare": 175.0,
+    "subtotal": 235.0,
+    "surge_multiplier": 1.2,
+    "surge_reason": "Late Night",
+    "surge_amount": 46.99999999999999,
+    "total_after_surge": 282.0,
+    "promo_code": null,
+    "discount_amount": 0,
+    "min_fare_applied": false,
+    "final_total": 282.0
+  },
+  {
+    "timestamp": "2026-04-10 00:07:36",
+    "vehicle_type": "economy",
+    "distance": 3.0,
+    "hour": 13,
+    "base_fare": 20,
+    "distance_fare": 30.0,
+    "subtotal": 50.0,
+    "surge_multiplier": 1.0,
+    "surge_reason": "No surge",
+    "surge_amount": 0.0,
+    "total_after_surge": 50.0,
+    "promo_code": "VIP30",
+    "discount_amount": 15.0,
+    "min_fare_applied": true,
+    "final_total": 50
+  }
+]
